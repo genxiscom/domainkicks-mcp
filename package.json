@@ -1,0 +1,30 @@
+{
+  "name": "domainkicks-mcp",
+  "version": "1.0.0",
+  "description": "Zero-auth MCP server for live registrar domain availability (800+ TLDs), AI brand naming, and GAVEL domain valuation via DomainKicks.",
+  "mcpName": "com.domainkicks/domainkicks",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "domainkicks-mcp": "./index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "domains",
+    "domain-availability",
+    "ai-domain-generator",
+    "domainkicks",
+    "genxis"
+  ],
+  "homepage": "https://domainkicks.com/mcp-docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/genxiscom/domainkicks-mcp.git"
+  },
+  "author": "GenXis, Inc.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
